@@ -1,0 +1,7 @@
+[debug] > Exec(compile, None, None)
+[debug] Evaluating tasks: Compile / compile
+[debug] Running task... Cancel: Signal, check cycles: false, forcegc: true
+[info] compiling 1 Scala source to C:\Users\STEFAN\Desktop\Projects\ScalaSystemProject\target\scala-3.3.7\classes ...
+[info] done compiling
+[success] Total time: 3 s, completed Dec 10, 2025, 10:36:52 PM
+[debug] > Exec(idea-shell, None, None)

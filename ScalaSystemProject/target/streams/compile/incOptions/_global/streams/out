@@ -1,0 +1,14 @@
+[debug] Created transactional ClassFileManager with tempDir = C:\Users\STEFAN\Desktop\Projects\ScalaSystemProject\target\scala-3.3.7\classes.bak
+[debug] About to delete class files:
+[debug] We backup class files:
+[debug] Created transactional ClassFileManager with tempDir = C:\Users\STEFAN\Desktop\Projects\ScalaSystemProject\target\scala-3.3.7\classes.bak
+[debug] About to delete class files:
+[debug] We backup class files:
+[debug] Registering generated classes:
+[debug] 	main$package.class
+[debug] 	main.class
+[debug] 	main$package$.class
+[debug] 	main$package.tasty
+[debug] 	main.tasty
+[debug] 	main$package$.tasty
+[debug] Removing the temporary directory used for backing up class files: C:\Users\STEFAN\Desktop\Projects\ScalaSystemProject\target\scala-3.3.7\classes.bak
